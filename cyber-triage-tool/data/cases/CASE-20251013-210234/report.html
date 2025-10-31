@@ -1,0 +1,36 @@
+<html><head><meta charset='utf-8'><title>Cyber Triage Report</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif} table{border-collapse:collapse} td,th{border:1px solid #ddd;padding:6px}</style>
+</head><body>
+<h1>Cyber Triage Report</h1>
+<p><strong>Case:</strong> CASE-20251013-210234 | <strong>When:</strong> 2025-10-13T15:32:35.610808Z | <strong>Target:</strong> D:\GATE</p>
+<h2>Findings</h2>
+<table>
+<tr><th>Path</th><th>SHA256</th><th>Entropy</th><th>Flags</th><th>YARA</th><th>PE</th></tr>
+<tr><td>D:\GATE\gate payment.pdf</td><td>74345763929cbfc6456612ecd972faa5ae795d04eaa1ef0e68409923bfdd831a</td><td>6.938</td><td></td><td></td><td></td></tr>
+<tr><td>D:\GATE\photo.jpg</td><td>d29fca4d9125eef5e4020b7918d24dccda5c6474b7355142efd3dc304aa7f6bf</td><td>7.5837</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\Receipt.pdf</td><td>7509fcf18469f4234020e843cbdbe92b4b3e96a7d887f855b0be28a08990aa3d</td><td>6.9375</td><td></td><td></td><td></td></tr>
+<tr><td>D:\GATE\WhatsApp Image 2025-09-04 at 13.57.55_94954e71.jpg</td><td>c1ba635ec99dea5b5efddbd540863fbc8a7a2ec87dcbe048a212b669730e0c25</td><td>7.9425</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\WhatsApp Image 2025-09-30 at 11.08.10_d19e0f03.jpg</td><td>559d81d1a4df8ee476c4b19aab32ca8509286b2f4d0936454994938e5bb760cf</td><td>7.8135</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\1660661465105.jpg</td><td>d54e406c8229bba6a1bb0092c422e16aeed4eca53a8aa3bbc0445609d83182e3</td><td>7.9292</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\1660661465105.pdf</td><td>5bcd343ee5867a5236e9b0ecbd98af54d5a72c510d1c39ec62cfac037c7f89e0</td><td>7.9896</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\1660661465105_compressed.pdf</td><td>ebd8757061d3fe7d046f8f48e52a811895179d0d9e63bdda61f521f77ef963c7</td><td>7.9877</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\EAadhaar_2821360870154820231124151529_04092025131727.pdf</td><td>2c9c1e69d9a2ed471b99836aee9973678444fb04fbb4126ed8b9f444402d45c1</td><td>7.992</td><td>high_entropy, yara_match</td><td>Bitcoin_Wallet_Address</td><td></td></tr>
+<tr><td>D:\GATE\doc\EAadhaar_2821360870154820231124151529_04092025131727_compressed (1).pdf</td><td>92b95456e27bea568f8ebf016f2d47a488f98fc197e47dd9f8e6cd6d8fc916cf</td><td>7.9754</td><td>high_entropy, yara_match</td><td>Bitcoin_Wallet_Address</td><td></td></tr>
+<tr><td>D:\GATE\doc\EAadhaar_2821360870154820231124151529_04092025131727_compressed.pdf</td><td>92b95456e27bea568f8ebf016f2d47a488f98fc197e47dd9f8e6cd6d8fc916cf</td><td>7.9754</td><td>high_entropy, yara_match</td><td>Bitcoin_Wallet_Address</td><td></td></tr>
+<tr><td>D:\GATE\doc\G132A42ApplicationForm (1).pdf</td><td>82f65dde85922ea9dcce6f839016426c186ff1c664c10ed58098a1563426fc6f</td><td>7.9927</td><td>high_entropy, yara_match</td><td>Bitcoin_Wallet_Address</td><td></td></tr>
+<tr><td>D:\GATE\doc\G132A42ApplicationForm (2).pdf</td><td>e4ac440a29784580dca309881ae908e033179a9a725e7f7b1e45030da149bfd4</td><td>7.9927</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\G132A42ApplicationForm.pdf</td><td>b56c75e0eacc600b148830ba5c2319c52243360223369dc2fc70a65267bf6ee4</td><td>7.9927</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\G166H65ApplicationForm.pdf</td><td>c4f96840087e3bd4a2489c26b093a7feeb14fc76c0eb2376599721a606921ab2</td><td>7.9689</td><td>high_entropy, yara_match</td><td>Bitcoin_Wallet_Address</td><td></td></tr>
+<tr><td>D:\GATE\doc\sign2.jpg</td><td>e8e57c75795d887124a24cbd117a69aca9356b13907d0989b14818ccda8fc28c</td><td>7.8932</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\doc\आधार_3.pdf</td><td>14bbc727f4a8b54e71b150dd97cec155c3a3731483b2f0644ad445fc1c366bd0</td><td>7.7483</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\CS12025.pdf</td><td>81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81</td><td>7.9031</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\CS124S5.pdf</td><td>18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd</td><td>7.8926</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\CS22025.pdf</td><td>6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd</td><td>7.869</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\CS224S6.pdf</td><td>b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072</td><td>7.8803</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\DA24S1.pdf</td><td>8ba7f11014fc63413961cde0592da1ac67babf0bb0b488db33b5b86ade1db27b</td><td>7.9136</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\Detailed_Answers.pdf</td><td>31f5d73994a1bce154daed8879f4aea6d0a6a6960f0b0cd96c247c870bc767da</td><td>6.1284</td><td></td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\GATE-CS-2025-Set-1-Master-Question-Paper.pdf</td><td>81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81</td><td>7.9031</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\GATE-CS-2025-Set-2-Master-Question-Paper.pdf</td><td>6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd</td><td>7.869</td><td>high_entropy</td><td></td><td></td></tr>
+<tr><td>D:\GATE\pyq\GATE-DA-2025-Master-Question-Paper.pdf</td><td>11b3c959014a49cc2404bf45e3e03fdbc43c832fb9f133f24d787744b80e8cf5</td><td>7.9239</td><td>high_entropy</td><td></td><td></td></tr>
+</table>
+</body></html>

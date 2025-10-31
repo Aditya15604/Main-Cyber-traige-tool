@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "case_id": "CASE-20251014-122542",
+    "generated_at": "2025-10-14T06:55:42.967016Z",
+    "target": "C:\\Users\\ADITYA\\Contacts",
+    "count": 1
+  },
+  "items": [
+    {
+      "path": "C:\\Users\\ADITYA\\Contacts\\desktop.ini",
+      "flags": [],
+      "hashes": {
+        "sha256": "48a6703a09f1197ee85208d5821032b77d20b3368c6b4de890c44fb482149cf7"
+      },
+      "entropy": 3.5654,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    }
+  ]
+}

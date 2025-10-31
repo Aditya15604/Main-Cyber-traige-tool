@@ -1,0 +1,383 @@
+{
+  "summary": {
+    "case_id": "CASE-20251030-203728",
+    "generated_at": "2025-10-30T15:07:30.489851Z",
+    "target": "D:\\GATE",
+    "count": 26
+  },
+  "items": [
+    {
+      "path": "D:\\GATE\\gate payment.pdf",
+      "flags": [],
+      "hashes": {
+        "sha256": "74345763929cbfc6456612ecd972faa5ae795d04eaa1ef0e68409923bfdd831a"
+      },
+      "entropy": 6.938,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\photo.jpg",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "d29fca4d9125eef5e4020b7918d24dccda5c6474b7355142efd3dc304aa7f6bf"
+      },
+      "entropy": 7.5837,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\Receipt.pdf",
+      "flags": [],
+      "hashes": {
+        "sha256": "7509fcf18469f4234020e843cbdbe92b4b3e96a7d887f855b0be28a08990aa3d"
+      },
+      "entropy": 6.9375,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\WhatsApp Image 2025-09-04 at 13.57.55_94954e71.jpg",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "c1ba635ec99dea5b5efddbd540863fbc8a7a2ec87dcbe048a212b669730e0c25"
+      },
+      "entropy": 7.9425,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\WhatsApp Image 2025-09-30 at 11.08.10_d19e0f03.jpg",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "559d81d1a4df8ee476c4b19aab32ca8509286b2f4d0936454994938e5bb760cf"
+      },
+      "entropy": 7.8135,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\1660661465105.jpg",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "d54e406c8229bba6a1bb0092c422e16aeed4eca53a8aa3bbc0445609d83182e3"
+      },
+      "entropy": 7.9292,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\1660661465105.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "5bcd343ee5867a5236e9b0ecbd98af54d5a72c510d1c39ec62cfac037c7f89e0"
+      },
+      "entropy": 7.9896,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\1660661465105_compressed.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "ebd8757061d3fe7d046f8f48e52a811895179d0d9e63bdda61f521f77ef963c7"
+      },
+      "entropy": 7.9877,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\EAadhaar_2821360870154820231124151529_04092025131727.pdf",
+      "flags": [
+        "high_entropy",
+        "yara_match"
+      ],
+      "hashes": {
+        "sha256": "2c9c1e69d9a2ed471b99836aee9973678444fb04fbb4126ed8b9f444402d45c1"
+      },
+      "entropy": 7.992,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": [
+        "Bitcoin_Wallet_Address"
+      ]
+    },
+    {
+      "path": "D:\\GATE\\doc\\EAadhaar_2821360870154820231124151529_04092025131727_compressed (1).pdf",
+      "flags": [
+        "high_entropy",
+        "yara_match"
+      ],
+      "hashes": {
+        "sha256": "92b95456e27bea568f8ebf016f2d47a488f98fc197e47dd9f8e6cd6d8fc916cf"
+      },
+      "entropy": 7.9754,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": [
+        "Bitcoin_Wallet_Address"
+      ]
+    },
+    {
+      "path": "D:\\GATE\\doc\\EAadhaar_2821360870154820231124151529_04092025131727_compressed.pdf",
+      "flags": [
+        "high_entropy",
+        "yara_match"
+      ],
+      "hashes": {
+        "sha256": "92b95456e27bea568f8ebf016f2d47a488f98fc197e47dd9f8e6cd6d8fc916cf"
+      },
+      "entropy": 7.9754,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": [
+        "Bitcoin_Wallet_Address"
+      ]
+    },
+    {
+      "path": "D:\\GATE\\doc\\G132A42ApplicationForm (1).pdf",
+      "flags": [
+        "high_entropy",
+        "yara_match"
+      ],
+      "hashes": {
+        "sha256": "82f65dde85922ea9dcce6f839016426c186ff1c664c10ed58098a1563426fc6f"
+      },
+      "entropy": 7.9927,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": [
+        "Bitcoin_Wallet_Address"
+      ]
+    },
+    {
+      "path": "D:\\GATE\\doc\\G132A42ApplicationForm (2).pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "e4ac440a29784580dca309881ae908e033179a9a725e7f7b1e45030da149bfd4"
+      },
+      "entropy": 7.9927,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\G132A42ApplicationForm.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "b56c75e0eacc600b148830ba5c2319c52243360223369dc2fc70a65267bf6ee4"
+      },
+      "entropy": 7.9927,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\G166H65ApplicationForm.pdf",
+      "flags": [
+        "high_entropy",
+        "yara_match"
+      ],
+      "hashes": {
+        "sha256": "c4f96840087e3bd4a2489c26b093a7feeb14fc76c0eb2376599721a606921ab2"
+      },
+      "entropy": 7.9689,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": [
+        "Bitcoin_Wallet_Address"
+      ]
+    },
+    {
+      "path": "D:\\GATE\\doc\\sign2.jpg",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "e8e57c75795d887124a24cbd117a69aca9356b13907d0989b14818ccda8fc28c"
+      },
+      "entropy": 7.8932,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\doc\\आधार_3.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "14bbc727f4a8b54e71b150dd97cec155c3a3731483b2f0644ad445fc1c366bd0"
+      },
+      "entropy": 7.7483,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\CS12025.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81"
+      },
+      "entropy": 7.9031,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\CS124S5.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "18cf9ac15c01bdbf9d767c7a402d63234a28ae91c8ec227090ba5a5fdef121dd"
+      },
+      "entropy": 7.8926,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\CS22025.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd"
+      },
+      "entropy": 7.869,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\CS224S6.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "b5012f2e7da399f4129e9ac5c1713493e3374ba9c9d30d600383dc535b3b5072"
+      },
+      "entropy": 7.8803,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\DA24S1.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "8ba7f11014fc63413961cde0592da1ac67babf0bb0b488db33b5b86ade1db27b"
+      },
+      "entropy": 7.9136,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\Detailed_Answers.pdf",
+      "flags": [],
+      "hashes": {
+        "sha256": "31f5d73994a1bce154daed8879f4aea6d0a6a6960f0b0cd96c247c870bc767da"
+      },
+      "entropy": 6.1284,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\GATE-CS-2025-Set-1-Master-Question-Paper.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "81a6517cc058c3a471dce9a39a6bb2291f4fff9aa7ebebe6a5f337f61e25ee81"
+      },
+      "entropy": 7.9031,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\GATE-CS-2025-Set-2-Master-Question-Paper.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "6ed18668acb46b636ca0badf132d904756e4377a9972e8484a05eaebe9f17ddd"
+      },
+      "entropy": 7.869,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    },
+    {
+      "path": "D:\\GATE\\pyq\\GATE-DA-2025-Master-Question-Paper.pdf",
+      "flags": [
+        "high_entropy"
+      ],
+      "hashes": {
+        "sha256": "11b3c959014a49cc2404bf45e3e03fdbc43c832fb9f133f24d787744b80e8cf5"
+      },
+      "entropy": 7.9239,
+      "pe_info": {
+        "is_pe": false
+      },
+      "yara_matches": []
+    }
+  ]
+}

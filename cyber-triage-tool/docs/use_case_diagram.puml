@@ -1,0 +1,64 @@
+@startuml Cyber Triage Tool - Automated Use Case Diagram
+
+left to right direction
+skinparam actorStyle awesome
+skinparam usecase {
+  BackgroundColor LightBlue
+  BorderColor DarkBlue
+  ArrowColor DarkBlue
+  ActorBorderColor black
+  ActorFontStyle bold
+}
+
+' Define actors
+actor "User" as user
+actor "System" as system
+
+' Define use cases
+rectangle "Automated Cyber Triage Tool" {
+  ' Authentication
+  usecase "1. Login to System" as UC1
+  
+  ' Main User Flows
+  usecase "2. Start Automated Scan" as UC2
+  usecase "3. Upload Files for Analysis" as UC3
+  usecase "4. View Automated Analysis" as UC4
+  usecase "5. Generate Report" as UC5
+  
+  ' System Automated Features
+  usecase "A1. Auto-detect Threats" as SYS1
+  usecase "A2. Classify Findings" as SYS2
+  usecase "A3. Suggest Remediation" as SYS3
+  usecase "A4. Schedule Scans" as SYS4
+  
+  ' User Relationships
+  user --> UC1
+  user --> UC2
+  user --> UC3
+  user --> UC4
+  user --> UC5
+  
+  ' System Automation
+  UC2 ..> SYS1 : <<include>>
+  UC3 ..> SYS1 : <<include>>
+  SYS1 ..> SYS2 : <<include>>
+  SYS2 ..> SYS3 : <<include>>
+  UC4 ..> SYS2 : <<include>>
+  UC5 ..> SYS2 : <<include>>
+  
+  ' Scheduled Scans
+  system --> SYS4
+  SYS4 ..> SYS1 : <<include>>
+}
+
+' Add automation notes
+note "Automated Analysis Includes:\n- Malware Detection\n- Vulnerability Scanning\n- System Integrity Checks" as N1
+SYS1 .. N1
+
+note "Automated Reporting:\n- Executive Summary\n- Detailed Findings\n- Remediation Steps\n- Risk Assessment" as N2
+UC5 .. N2
+
+note "Scheduling Options:\n- One-time Scans\n- Recurring Scans\n- Event-based Triggers" as N3
+SYS4 .. N3
+
+@enduml
